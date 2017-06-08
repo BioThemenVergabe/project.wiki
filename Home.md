@@ -6,9 +6,9 @@ _Hier wird die online Dokumentation zu diesem Projekt zu finden sein._
 
 ***
 
-## [Controller](/Controller)
+## Controller
 
-2. Controller
+2. [Controller](Controller)
    1. Controller
    2. HomeController
    3. RatingController
