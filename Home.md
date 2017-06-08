@@ -3,7 +3,6 @@ _Hier wird die online Dokumentation zu diesem Projekt zu finden sein._
 
 ## Motivation
 1.
-2. Anwendungsstruktur
 
 ***
 
